@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: FK Jarif Blog
-email:
+email: jariffaizul@gmail.com
 description: >- 
   Personal blog of Faizul Karim Jarif — documenting random thoughts,
   rants, discoveries, talks, and technical case studies.
